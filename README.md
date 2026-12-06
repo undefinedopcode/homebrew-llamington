@@ -7,10 +7,11 @@ single-binary coding agent for local and cloud models.
 
 ```bash
 brew tap undefinedopcode/llamington
+brew trust --formula undefinedopcode/llamington/llamington
 brew install llamington
 ```
 
-Or install directly without a separate tap step:
+Or install directly after tapping and trusting:
 
 ```bash
 brew install undefinedopcode/llamington/llamington
@@ -21,11 +22,12 @@ dependencies automatically; no prebuilt bottle is required.
 
 ### Trust
 
-Recent Homebrew versions may require you to trust a third-party formula before
-installing it:
+Recent Homebrew versions require third-party taps/formulae to be trusted. The
+commands above trust only this formula, which is the narrowest option. If you
+prefer to trust every formula in the tap, use:
 
 ```bash
-brew trust --formula undefinedopcode/llamington/llamington
+brew trust undefinedopcode/llamington
 ```
 
 Only trust the tap/formula if you trust this repository.
